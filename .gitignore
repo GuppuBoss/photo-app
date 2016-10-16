@@ -19,3 +19,5 @@ config/environment_variables.yml
 
 # Ignore application configuration
 /config/application.yml
+config.bat
+node_modules
